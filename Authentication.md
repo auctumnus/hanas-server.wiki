@@ -36,6 +36,6 @@ This will return a response like this:
     "accessToken": "eyJhb... (JWT cut for brevity) ...5ODQyNCw"
 }
 ```
-A refresh token lasts for thirty days. However, you can revoke the refresh token by deleting the session. This is analogous to logging out.
+A refresh token lasts for thirty days by default. However, you can revoke the refresh token by deleting the session. This is analogous to logging out.
 
 5. To log out, or delete the session, make an authenticated `DELETE` request to `/user/:username/session/:id`, where :id is the "id" value from the refresh object. This will invalidate the refresh token.
